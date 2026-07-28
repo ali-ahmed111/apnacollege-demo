@@ -1,4 +1,4 @@
 # apnacollege-demo
 this is my first git repository
 <br>
-Author - AliBhatti 
+Author - AliBhatti(apna college)
